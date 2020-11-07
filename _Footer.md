@@ -1,5 +1,5 @@
 - api
-    ```
+    ```python
     icu_lib = unreal.UEPyICUBPLibrary
 
     icu_lib.log_error_on_screen("error")
