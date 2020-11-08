@@ -16,7 +16,7 @@
     #### example for change view mode ####
     enum_view_mode_index = unreal.EViewModeIndex
     # set view mode 
-    # valid view mode :
+    # valid view mode , search with the string you saw in viewport:
 	"""
 	 BRUSH_WIREFRAME COLLISION_PAWN COLLISION_VISIBILITY GROUP_LOD_COLORATION 
 	 HLOD_COLORATION LIGHTING_ONLY LIGHTMAP_DENSITY LIGHT_COMPLEXITY 
