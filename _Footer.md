@@ -1,3 +1,7 @@
+
+
+
+
 - api
     ```python
     icu_lib = unreal.UEPyICUBPLibrary
@@ -12,4 +16,18 @@
         True, # enable swtich
         True # set switch value to true
     )
+
+    #### example for change view mode ####
+    enum_view_mode_index = unreal.EViewModeIndex
+    # set view mode 
+    # valid view mode , just use the string in viewport menu with uppser case :
+	"""
+		BRUSH_WIREFRAME COLLISION_PAWN COLLISION_VISIBILITY GROUP_LOD_COLORATION
+		HLOD_COLORATION LIGHTING_ONLY LIGHTMAP_DENSITY  LIGHT_COMPLEXITY  
+		LIT LIT_DETAIL_LIGHTING LIT_LIGHTMAP_DENSITY  LOD_COLORATION  
+		MATERIAL_TEXTURE_SCALE_ACCURACY  MESH_UV_DENSITY_ACCURACY 
+		PATH_TRACING  PRIMITIVE_DISTANCE_ACCURACY  
+		QUAD_OVERDRAW  RAY_TRACING_DEBUG
+	"""
+    icu_lib.change_view_mode(enum.LIT)
     ```
