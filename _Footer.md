@@ -28,4 +28,7 @@
 	 UNLIT VISUALIZE_BUFFER WIREFRAME
 	"""
     icu_lib.change_view_mode(enum.LIT)
+
+    # this method to select actor even actor is hidden
+    icu_lib.select_actor(actor)
     ```
