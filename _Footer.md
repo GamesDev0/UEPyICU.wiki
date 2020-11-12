@@ -32,5 +32,6 @@
     # this method to select actor even actor is hidden
     icu_lib.select_actor(actor)
 
-    # add Plugins/UEPyICU/Scripts/__ue_py_icu_init__.py as startup script
+    # add Plugins/UEPyICU/Scripts/__ue_py_icu_start_up__.py  as startup script
+    # add Plugins/UEPyICU/Scripts/__ue_py_icu_shut_down__.py as shutdown script
     ```
